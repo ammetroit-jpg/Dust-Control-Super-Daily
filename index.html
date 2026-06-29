@@ -1,0 +1,1138 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ฉีดพื้นลดฝุ่น Super Daily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cpac-blue: #03B2FF;
+      --cpac-blue-mid: #00B8EE;
+      --cpac-blue-dark: #0080CC;
+      --cpac-blue-light: #D8F5FF;
+      --cpac-blue-pale: #EBF9FF;
+      --cpac-navy: #21405D;
+      --cpac-navy-mid: #324F79;
+      --cpac-navy-light: #517197;
+      --cpac-white: #FFFFFF;
+      --cpac-bg: #F5FEFF;
+      --cpac-border: #DDEEF5;
+      --cpac-green: #3E7D3C;
+      --cpac-green-light: #D6EDCF;
+      --cpac-orange: #E87722;
+      --cpac-red: #C94A4A;
+      --font-display: "Prompt", "Sarabun", sans-serif;
+      --font-body: "Sarabun", sans-serif;
+      --shadow-sm: 0 1px 4px rgba(0, 0, 0, .07);
+      --shadow-md: 0 8px 24px rgba(33, 64, 93, .10);
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--cpac-navy);
+      background: var(--cpac-bg);
+      line-height: 1.55;
+    }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    .app-header {
+      background: linear-gradient(90deg, var(--cpac-blue) 0%, #23C5FF 54%, #87E4FF 100%);
+      color: white;
+      padding: 18px 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, .42);
+    }
+
+    .header-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .logo {
+      width: 104px;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 6px 12px rgba(0, 128, 204, .20));
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3vw, 38px);
+      line-height: 1.14;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 14px;
+      color: rgba(255, 255, 255, .92);
+    }
+
+    .header-status {
+      text-align: right;
+      font-weight: 600;
+      font-size: 13px;
+      color: white;
+      white-space: nowrap;
+    }
+
+    main {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 18px 18px 40px;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(245, 254, 255, .96);
+      border: 1px solid var(--cpac-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 14px;
+      backdrop-filter: blur(10px);
+    }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 10px;
+      align-items: end;
+    }
+
+    .field {
+      display: grid;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .field label {
+      font-size: 12px;
+      color: var(--cpac-navy-light);
+      font-weight: 600;
+    }
+
+    input, select {
+      width: 100%;
+      min-height: 38px;
+      border: 1px solid var(--cpac-border);
+      border-radius: 6px;
+      padding: 8px 10px;
+      background: white;
+      color: var(--cpac-navy);
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--cpac-blue);
+      box-shadow: 0 0 0 3px rgba(3, 178, 255, .16);
+    }
+
+    .span-2 { grid-column: span 2; }
+    .span-3 { grid-column: span 3; }
+    .span-4 { grid-column: span 4; }
+
+    .preset-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .preset-buttons {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid transparent;
+      border-radius: 6px;
+      min-height: 38px;
+      padding: 8px 14px;
+      color: var(--cpac-navy);
+      background: white;
+      cursor: pointer;
+      font-weight: 600;
+      transition: .15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary {
+      background: var(--cpac-blue);
+      color: white;
+      border-color: var(--cpac-blue);
+    }
+
+    .btn-primary:hover {
+      background: var(--cpac-blue-dark);
+      border-color: var(--cpac-blue-dark);
+    }
+
+    .btn-soft {
+      background: var(--cpac-blue-pale);
+      border-color: var(--cpac-border);
+      color: var(--cpac-navy-mid);
+    }
+
+    .btn-danger {
+      color: var(--cpac-red);
+      border-color: #F0C8C8;
+      background: #FFF7F7;
+    }
+
+    .tool-drawer {
+      margin-top: 10px;
+      border-top: 1px solid var(--cpac-border);
+      padding-top: 8px;
+    }
+
+    .tool-drawer summary {
+      cursor: pointer;
+      color: var(--cpac-navy-light);
+      font-weight: 600;
+      font-size: 13px;
+      width: fit-content;
+    }
+
+    .tool-panel {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) auto auto;
+      gap: 10px;
+      align-items: end;
+    }
+
+    .note {
+      color: var(--cpac-navy-light);
+      font-size: 12px;
+      margin-top: 6px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .kpi {
+      background: white;
+      border: 1px solid var(--cpac-border);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow-sm);
+      min-height: 108px;
+      display: grid;
+      align-content: space-between;
+    }
+
+    .kpi .label {
+      font-size: 13px;
+      color: var(--cpac-navy-light);
+      font-weight: 600;
+    }
+
+    .kpi .value {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1;
+      color: var(--cpac-blue-dark);
+      font-weight: 700;
+      margin-top: 8px;
+    }
+
+    .kpi .meta {
+      font-size: 12px;
+      color: var(--cpac-navy-light);
+      margin-top: 8px;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .panel {
+      background: white;
+      border: 1px solid var(--cpac-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+
+    .panel-header {
+      padding: 14px 16px 10px;
+      border-bottom: 1px solid var(--cpac-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .panel h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--cpac-navy);
+      letter-spacing: 0;
+    }
+
+    .panel-body {
+      padding: 14px 16px 16px;
+    }
+
+    .chart-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: minmax(92px, 150px) 1fr auto;
+      gap: 10px;
+      align-items: center;
+      font-size: 13px;
+    }
+
+    .bar-track {
+      height: 12px;
+      background: var(--cpac-blue-pale);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid #CFEFFA;
+    }
+
+    .bar-fill {
+      height: 100%;
+      min-width: 2px;
+      background: linear-gradient(90deg, var(--cpac-blue), var(--cpac-blue-dark));
+      border-radius: 999px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .table-wrap {
+      overflow: auto;
+      max-height: 520px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 760px;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: var(--cpac-blue);
+      color: white;
+      text-align: left;
+      padding: 9px 10px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    td {
+      border-bottom: 1px solid var(--cpac-border);
+      padding: 8px 10px;
+      vertical-align: top;
+      white-space: nowrap;
+    }
+
+    tr:nth-child(even) td {
+      background: var(--cpac-blue-pale);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 24px;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--cpac-blue-light);
+      color: var(--cpac-blue-dark);
+    }
+
+    .badge-green {
+      background: var(--cpac-green-light);
+      color: var(--cpac-green);
+    }
+
+    .badge-orange {
+      background: #FFF0E4;
+      color: #B95A13;
+    }
+
+    .badge-red {
+      background: #FFF0F0;
+      color: var(--cpac-red);
+    }
+
+    .empty-state {
+      padding: 28px;
+      text-align: center;
+      color: var(--cpac-navy-light);
+    }
+
+    @media (max-width: 1180px) {
+      .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .content-grid, .two-col { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 760px) {
+      .app-header { padding: 16px; }
+      .header-inner { grid-template-columns: 1fr; }
+      .header-status { text-align: left; }
+      .logo { width: 92px; }
+      main { padding: 12px 10px 28px; }
+      .toolbar { position: static; }
+      .filter-grid { grid-template-columns: 1fr; }
+      .span-2, .span-3, .span-4 { grid-column: span 1; }
+      .tool-panel { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: 1fr 1fr; }
+      .bar-row { grid-template-columns: 92px 1fr 44px; }
+    }
+
+    @media (max-width: 460px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <img class="logo" src="assets/cpac-logo.svg" alt="CPAC">
+      <div>
+        <h1>ฉีดพื้นลดฝุ่น Super Daily</h1>
+        <p class="subtitle">Dashboard สรุปการบันทึกฉีดพื้นลดฝุ่นประจำวัน แยกตามภาค แผนก และโรงงาน</p>
+      </div>
+      <div class="header-status" id="dataStatus">กำลังโหลดข้อมูล</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="ตัวกรองข้อมูล">
+      <div class="filter-grid">
+        <div class="field span-2">
+          <label for="startDate">วันเริ่มต้น</label>
+          <input id="startDate" type="date">
+        </div>
+        <div class="field span-2">
+          <label for="endDate">วันสิ้นสุด</label>
+          <input id="endDate" type="date">
+        </div>
+        <div class="field span-2">
+          <label for="regionFilter">ภาค</label>
+          <select id="regionFilter"></select>
+        </div>
+        <div class="field span-2">
+          <label for="departmentFilter">แผนก</label>
+          <select id="departmentFilter"></select>
+        </div>
+        <div class="field span-2">
+          <label for="plantFilter">โรงงาน</label>
+          <select id="plantFilter"></select>
+        </div>
+        <div class="field span-2">
+          <label for="slotFilter">ช่วงเวลา</label>
+          <select id="slotFilter"></select>
+        </div>
+        <div class="field span-4">
+          <label for="searchBox">ค้นหา</label>
+          <input id="searchBox" type="search" placeholder="ค้นหาโรงงาน แผนก ผู้บันทึก หรือรหัสรายการ">
+        </div>
+        <div class="field span-2">
+          <label for="distanceFilter">ตรวจพิกัด</label>
+          <select id="distanceFilter">
+            <option value="all">ทั้งหมด</option>
+            <option value="ok">ไม่เกิน 0.5 กม.</option>
+            <option value="far">เกิน 0.5 กม.</option>
+            <option value="missing">ไม่มีค่าระยะห่าง</option>
+          </select>
+        </div>
+        <div class="field span-2">
+          <label>&nbsp;</label>
+          <button class="btn btn-primary" id="refreshBtn" type="button">รีเฟรชข้อมูล</button>
+        </div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-buttons" aria-label="ตัวเลือกช่วงวันที่">
+          <button class="btn btn-soft" data-range="today" type="button">วันนี้</button>
+          <button class="btn btn-soft" data-range="yesterday" type="button">เมื่อวาน</button>
+          <button class="btn btn-soft" data-range="week" type="button">สัปดาห์นี้</button>
+          <button class="btn btn-soft" data-range="month" type="button">เดือนนี้</button>
+          <button class="btn btn-soft" data-range="quarter" type="button">ไตรมาสนี้</button>
+          <button class="btn btn-soft" data-range="all" type="button">ทั้งหมด</button>
+        </div>
+        <button class="btn" id="resetFiltersBtn" type="button">ล้างตัวกรอง</button>
+      </div>
+      <details class="tool-drawer">
+        <summary>จัดการข้อมูล</summary>
+        <div class="tool-panel">
+          <div class="field">
+            <label for="fileInput">Upload/เลือกไฟล์ CSV หรือ Excel</label>
+            <input id="fileInput" type="file" accept=".csv,.xlsx,.xls">
+            <div class="note">ข้อมูลที่นำเข้าจะต่อท้ายข้อมูลเดิมในเครื่องนี้เท่านั้น และตัดซ้ำด้วยรหัสรายการหรือวัน-เวลา-โรงงาน</div>
+          </div>
+          <button class="btn btn-soft" id="exportBtn" type="button">Export CSV รวม</button>
+          <button class="btn btn-danger" id="clearLocalBtn" type="button">Clear local data</button>
+        </div>
+        <div class="note" id="importStatus"></div>
+      </details>
+    </section>
+
+    <section class="kpi-grid" aria-label="ตัวชี้วัดสำคัญ">
+      <div class="kpi"><div class="label">รายการฉีดพื้น</div><div class="value" id="kpiRecords">0</div><div class="meta" id="kpiRecordsMeta">ในช่วงที่เลือก</div></div>
+      <div class="kpi"><div class="label">โรงงานที่มีบันทึก</div><div class="value" id="kpiActivePlants">0</div><div class="meta" id="kpiCoverageMeta">จาก Master</div></div>
+      <div class="kpi"><div class="label">อัตราครอบคลุม</div><div class="value" id="kpiCoverage">0%</div><div class="meta">เทียบรายชื่อโรงงานทั้งหมด</div></div>
+      <div class="kpi"><div class="label">ช่วงเวลาเช้า</div><div class="value" id="kpiMorning">0</div><div class="meta">รายการที่บันทึกช่วงเช้า</div></div>
+      <div class="kpi"><div class="label">ช่วงเวลาบ่าย</div><div class="value" id="kpiAfternoon">0</div><div class="meta">รายการที่บันทึกช่วงบ่าย</div></div>
+      <div class="kpi"><div class="label">พิกัดเกิน 0.5 กม.</div><div class="value" id="kpiFar">0</div><div class="meta">รายการที่ควรตรวจสอบ</div></div>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <div class="panel-header">
+          <h2>แนวโน้มรายวัน</h2>
+          <span class="badge" id="dateRangeBadge">ทั้งหมด</span>
+        </div>
+        <div class="panel-body">
+          <div class="chart-list" id="dailyChart"></div>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <h2>ช่วงเวลาฉีด</h2>
+          <span class="badge badge-green" id="slotSummaryBadge">0 รายการ</span>
+        </div>
+        <div class="panel-body">
+          <div class="chart-list" id="slotChart"></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="two-col">
+      <article class="panel">
+        <div class="panel-header"><h2>สรุปตามภาค</h2></div>
+        <div class="panel-body"><div class="chart-list" id="regionChart"></div></div>
+      </article>
+      <article class="panel">
+        <div class="panel-header"><h2>Top 10 โรงงาน</h2></div>
+        <div class="panel-body"><div class="chart-list" id="plantChart"></div></div>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <div class="panel-header">
+          <h2>สรุปตามโรงงาน</h2>
+          <span class="badge" id="plantTableBadge">0 โรงงาน</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ภาค</th>
+                <th>แผนก</th>
+                <th>โรงงาน</th>
+                <th>จำนวนครั้ง</th>
+                <th>เช้า</th>
+                <th>บ่าย</th>
+                <th>ล่าสุด</th>
+                <th>สถานะ</th>
+              </tr>
+            </thead>
+            <tbody id="plantSummaryBody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <h2>โรงงานยังไม่มีบันทึก</h2>
+          <span class="badge badge-orange" id="missingPlantBadge">0 โรงงาน</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>ภาค</th><th>แผนก</th><th>โรงงาน</th></tr>
+            </thead>
+            <tbody id="missingPlantBody"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel" style="margin-top:14px;">
+      <div class="panel-header">
+        <h2>รายการล่าสุด</h2>
+        <span class="badge" id="latestBadge">0 รายการ</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>วันที่</th>
+              <th>เวลา</th>
+              <th>ช่วงเวลา</th>
+              <th>ภาค</th>
+              <th>แผนก</th>
+              <th>โรงงาน</th>
+              <th>ผู้บันทึก</th>
+              <th>ภาพยืนยัน</th>
+              <th>ระยะห่าง</th>
+            </tr>
+          </thead>
+          <tbody id="latestBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="data/embedded-data.js"></script>
+  <script>
+    const LOCAL_KEY = "cpac_dust_control_local_records_v1";
+    const DATA_CSV = "data/dust-control-data.csv";
+    const MASTER_JSON = "data/master-plants.json";
+    const TODAY = "2026-06-29";
+    const FAR_DISTANCE_KM = 0.5;
+
+    const state = {
+      centralRecords: [],
+      localRecords: [],
+      records: [],
+      filtered: [],
+      masterPlants: [],
+      filtersReady: false
+    };
+
+    const el = (id) => document.getElementById(id);
+    const fmt = new Intl.NumberFormat("th-TH");
+
+    function cleanText(value) {
+      return String(value ?? "").replace(/^\uFEFF/, "").replace(/\s+/g, " ").trim();
+    }
+
+    function parseCsv(text) {
+      const rows = [];
+      let row = [];
+      let field = "";
+      let inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+        if (ch === '"') {
+          if (inQuotes && next === '"') {
+            field += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+        } else if (ch === "," && !inQuotes) {
+          row.push(field);
+          field = "";
+        } else if ((ch === "\n" || ch === "\r") && !inQuotes) {
+          if (ch === "\r" && next === "\n") i++;
+          row.push(field);
+          if (row.some((cell) => cell !== "")) rows.push(row);
+          row = [];
+          field = "";
+        } else {
+          field += ch;
+        }
+      }
+      row.push(field);
+      if (row.some((cell) => cell !== "")) rows.push(row);
+      const headers = rows.shift()?.map(cleanText) || [];
+      return rows.map((cells) => Object.fromEntries(headers.map((header, index) => [header, cells[index] ?? ""])));
+    }
+
+    function toCsv(rows) {
+      if (!rows.length) return "";
+      const headers = ["record_id", "date", "time", "time_slot", "recorder", "plant", "region", "department", "recommended_slot", "has_photo", "distance_km"];
+      const escape = (value) => {
+        const text = cleanText(value);
+        return /[",\n\r]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+      };
+      return [headers.join(","), ...rows.map((row) => headers.map((key) => escape(row[key])).join(","))].join("\n");
+    }
+
+    function parseThaiDate(value) {
+      const text = cleanText(value);
+      const match = text.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+      if (!match) return "";
+      let [, day, month, year] = match.map(Number);
+      if (year > 2400) year -= 543;
+      return `${year.toString().padStart(4, "0")}-${month.toString().padStart(2, "0")}-${day.toString().padStart(2, "0")}`;
+    }
+
+    function splitLatLng(value) {
+      const parts = cleanText(value).split(",").map((part) => part.trim());
+      return parts.length === 2 ? parts : ["", ""];
+    }
+
+    function normalizeRecord(input) {
+      const recordId = cleanText(input.record_id || input.DC_ID);
+      const date = cleanText(input.date) || parseThaiDate(input["วันที่"]);
+      const [recordLat, recordLng] = splitLatLng(input["พิกัดที่บันทึก"]);
+      const [plantLat, plantLng] = splitLatLng(input["พิกัดโรงงาน"]);
+      const fallbackKey = [
+        date,
+        cleanText(input.time || input["เวลา"]),
+        cleanText(input.plant || input["สังกัดโรงงาน"]),
+        cleanText(input.time_slot || input["ช่วงเวลาที่ฉีด"]),
+        cleanText(input.recorder || input["ผู้บันทึก/ผู้รับผิดชอบข้อมูล"])
+      ].join("|");
+
+      return {
+        record_id: recordId || fallbackKey,
+        date,
+        thai_date: cleanText(input.thai_date || input["วันที่"]),
+        time: cleanText(input.time || input["เวลา"]),
+        time_slot: cleanText(input.time_slot || input["ช่วงเวลาที่ฉีด"]),
+        recorder: cleanText(input.recorder || input["ผู้บันทึก/ผู้รับผิดชอบข้อมูล"]),
+        plant: cleanText(input.plant || input["สังกัดโรงงาน"]),
+        region: cleanText(input.region || input["สังกัดภาค"]),
+        department: cleanText(input.department || input["สังกัดแผนก"]),
+        record_lat: cleanText(input.record_lat || recordLat),
+        record_lng: cleanText(input.record_lng || recordLng),
+        plant_lat: cleanText(input.plant_lat || plantLat),
+        plant_lng: cleanText(input.plant_lng || plantLng),
+        recommended_slot: cleanText(input.recommended_slot || input["ช่วงเวลาฉีดล้างที่แนะนำ"]),
+        has_photo: cleanText(input.has_photo) || (cleanText(input["ภาพถ่ายยืนยัน"]) ? "มี" : "ไม่มี"),
+        distance_km: cleanText(input.distance_km || input["ระยะห่างจากโรงงาน(กม.)"])
+      };
+    }
+
+    function mergeRecords(...groups) {
+      const byId = new Map();
+      groups.flat().map(normalizeRecord).forEach((record) => {
+        if (!record.record_id || !record.date || !record.plant) return;
+        byId.set(record.record_id, record);
+      });
+      return [...byId.values()].sort((a, b) => `${a.date} ${a.time}`.localeCompare(`${b.date} ${b.time}`));
+    }
+
+    async function fetchText(url) {
+      const response = await fetch(url, { cache: "no-store" });
+      if (!response.ok) throw new Error(`โหลด ${url} ไม่สำเร็จ`);
+      return response.text();
+    }
+
+    async function loadCentralData() {
+      try {
+        const [csvText, masterResponse] = await Promise.all([
+          fetchText(DATA_CSV),
+          fetch(MASTER_JSON, { cache: "no-store" })
+        ]);
+        if (!masterResponse.ok) throw new Error("โหลด master ไม่สำเร็จ");
+        state.centralRecords = parseCsv(csvText).map(normalizeRecord);
+        state.masterPlants = (await masterResponse.json()).map((plant) => ({
+          region: cleanText(plant.region),
+          department: cleanText(plant.department),
+          plant: cleanText(plant.plant),
+          plant_code: cleanText(plant.plant_code)
+        }));
+        el("dataStatus").textContent = "โหลดจาก data/ แล้ว";
+      } catch (error) {
+        state.centralRecords = (window.EMBEDDED_DUST_RECORDS || []).map(normalizeRecord);
+        state.masterPlants = (window.EMBEDDED_MASTER_PLANTS || []).map((plant) => ({
+          region: cleanText(plant.region),
+          department: cleanText(plant.department),
+          plant: cleanText(plant.plant),
+          plant_code: cleanText(plant.plant_code)
+        }));
+        el("dataStatus").textContent = "ใช้ข้อมูล fallback ในหน้าเว็บ";
+      }
+    }
+
+    function loadLocalData() {
+      try {
+        state.localRecords = JSON.parse(localStorage.getItem(LOCAL_KEY) || "[]").map(normalizeRecord);
+      } catch {
+        state.localRecords = [];
+      }
+    }
+
+    function saveLocalData(records) {
+      state.localRecords = mergeRecords(records);
+      localStorage.setItem(LOCAL_KEY, JSON.stringify(state.localRecords));
+    }
+
+    function unique(values) {
+      return [...new Set(values.map(cleanText).filter(Boolean))].sort((a, b) => a.localeCompare(b, "th"));
+    }
+
+    function setOptions(select, values, labelAll) {
+      const current = select.value;
+      select.innerHTML = `<option value="">${labelAll}</option>` + values.map((value) => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`).join("");
+      if (values.includes(current)) select.value = current;
+    }
+
+    function populateFilters() {
+      const regions = unique(state.masterPlants.map((item) => item.region).concat(state.records.map((item) => item.region)));
+      const selectedRegion = el("regionFilter").value;
+      const selectedDepartment = el("departmentFilter").value;
+      const departments = unique(state.masterPlants.concat(state.records).filter((item) => !selectedRegion || item.region === selectedRegion).map((item) => item.department));
+      const plants = unique(state.masterPlants.concat(state.records).filter((item) => {
+        return (!selectedRegion || item.region === selectedRegion) && (!selectedDepartment || item.department === selectedDepartment);
+      }).map((item) => item.plant));
+      const slots = unique(state.records.map((item) => item.time_slot));
+
+      setOptions(el("regionFilter"), regions, "ทุกภาค");
+      setOptions(el("departmentFilter"), departments, "ทุกแผนก");
+      setOptions(el("plantFilter"), plants, "ทุกโรงงาน");
+      setOptions(el("slotFilter"), slots, "ทุกช่วงเวลา");
+      state.filtersReady = true;
+    }
+
+    function applyFilters() {
+      const start = el("startDate").value;
+      const end = el("endDate").value;
+      const region = el("regionFilter").value;
+      const department = el("departmentFilter").value;
+      const plant = el("plantFilter").value;
+      const slot = el("slotFilter").value;
+      const distance = el("distanceFilter").value;
+      const query = cleanText(el("searchBox").value).toLowerCase();
+
+      state.filtered = state.records.filter((row) => {
+        const distanceValue = Number(row.distance_km);
+        const haystack = [row.record_id, row.date, row.time, row.time_slot, row.recorder, row.plant, row.region, row.department].join(" ").toLowerCase();
+        if (start && row.date < start) return false;
+        if (end && row.date > end) return false;
+        if (region && row.region !== region) return false;
+        if (department && row.department !== department) return false;
+        if (plant && row.plant !== plant) return false;
+        if (slot && row.time_slot !== slot) return false;
+        if (distance === "ok" && !(Number.isFinite(distanceValue) && distanceValue <= FAR_DISTANCE_KM)) return false;
+        if (distance === "far" && !(Number.isFinite(distanceValue) && distanceValue > FAR_DISTANCE_KM)) return false;
+        if (distance === "missing" && Number.isFinite(distanceValue)) return false;
+        if (query && !haystack.includes(query)) return false;
+        return true;
+      });
+
+      render();
+    }
+
+    function getMasterInScope() {
+      const region = el("regionFilter").value;
+      const department = el("departmentFilter").value;
+      const plant = el("plantFilter").value;
+      return state.masterPlants.filter((item) => {
+        return (!region || item.region === region) && (!department || item.department === department) && (!plant || item.plant === plant);
+      });
+    }
+
+    function groupCount(rows, key) {
+      const result = new Map();
+      rows.forEach((row) => {
+        const name = row[key] || "ไม่ระบุ";
+        result.set(name, (result.get(name) || 0) + 1);
+      });
+      return [...result.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "th"));
+    }
+
+    function renderBars(containerId, data, options = {}) {
+      const container = el(containerId);
+      const max = Math.max(1, ...data.map((item) => item[1]));
+      if (!data.length) {
+        container.innerHTML = `<div class="empty-state">ไม่มีข้อมูลในช่วงที่เลือก</div>`;
+        return;
+      }
+      container.innerHTML = data.slice(0, options.limit || data.length).map(([label, value]) => {
+        const width = Math.max(2, Math.round((value / max) * 100));
+        return `<div class="bar-row">
+          <div title="${escapeHtml(label)}">${escapeHtml(label)}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${width}%"></div></div>
+          <strong>${fmt.format(value)}</strong>
+        </div>`;
+      }).join("");
+    }
+
+    function render() {
+      const rows = state.filtered;
+      const masterScope = getMasterInScope();
+      const activePlants = new Set(rows.map((row) => row.plant));
+      const morning = rows.filter((row) => row.time_slot.includes("เช้า")).length;
+      const afternoon = rows.filter((row) => row.time_slot.includes("บ่าย")).length;
+      const far = rows.filter((row) => Number(row.distance_km) > FAR_DISTANCE_KM).length;
+      const coverage = masterScope.length ? Math.round((activePlants.size / masterScope.length) * 100) : 0;
+
+      el("kpiRecords").textContent = fmt.format(rows.length);
+      el("kpiActivePlants").textContent = fmt.format(activePlants.size);
+      el("kpiCoverage").textContent = `${fmt.format(coverage)}%`;
+      el("kpiMorning").textContent = fmt.format(morning);
+      el("kpiAfternoon").textContent = fmt.format(afternoon);
+      el("kpiFar").textContent = fmt.format(far);
+      el("kpiCoverageMeta").textContent = `จาก Master ${fmt.format(masterScope.length)} โรงงาน`;
+      el("slotSummaryBadge").textContent = `${fmt.format(rows.length)} รายการ`;
+      el("dateRangeBadge").textContent = describeDateRange();
+
+      renderBars("dailyChart", groupCount(rows, "date").sort((a, b) => a[0].localeCompare(b[0])));
+      renderBars("slotChart", groupCount(rows, "time_slot"));
+      renderBars("regionChart", groupCount(rows, "region"));
+      renderBars("plantChart", groupCount(rows, "plant"), { limit: 10 });
+      renderPlantTables(rows, masterScope);
+      renderLatest(rows);
+    }
+
+    function renderPlantTables(rows, masterScope) {
+      const byPlant = new Map();
+      rows.forEach((row) => {
+        if (!byPlant.has(row.plant)) {
+          byPlant.set(row.plant, { region: row.region, department: row.department, plant: row.plant, total: 0, morning: 0, afternoon: 0, latest: "" });
+        }
+        const item = byPlant.get(row.plant);
+        item.total += 1;
+        if (row.time_slot.includes("เช้า")) item.morning += 1;
+        if (row.time_slot.includes("บ่าย")) item.afternoon += 1;
+        const stamp = `${row.date} ${row.time}`;
+        if (stamp > item.latest) item.latest = stamp;
+      });
+
+      const summary = [...byPlant.values()].sort((a, b) => b.total - a.total || a.plant.localeCompare(b.plant, "th"));
+      el("plantTableBadge").textContent = `${fmt.format(summary.length)} โรงงาน`;
+      el("plantSummaryBody").innerHTML = summary.length ? summary.map((item) => `<tr>
+        <td>${escapeHtml(item.region)}</td>
+        <td>${escapeHtml(item.department)}</td>
+        <td><strong>${escapeHtml(item.plant)}</strong></td>
+        <td>${fmt.format(item.total)}</td>
+        <td>${fmt.format(item.morning)}</td>
+        <td>${fmt.format(item.afternoon)}</td>
+        <td>${escapeHtml(item.latest)}</td>
+        <td>${item.morning && item.afternoon ? '<span class="badge badge-green">มีเช้า/บ่าย</span>' : '<span class="badge">มีบันทึก</span>'}</td>
+      </tr>`).join("") : `<tr><td colspan="8" class="empty-state">ไม่มีข้อมูลในช่วงที่เลือก</td></tr>`;
+
+      const missing = masterScope.filter((plant) => !byPlant.has(plant.plant));
+      el("missingPlantBadge").textContent = `${fmt.format(missing.length)} โรงงาน`;
+      el("missingPlantBody").innerHTML = missing.length ? missing.map((item) => `<tr>
+        <td>${escapeHtml(item.region)}</td>
+        <td>${escapeHtml(item.department)}</td>
+        <td><strong>${escapeHtml(item.plant)}</strong></td>
+      </tr>`).join("") : `<tr><td colspan="3" class="empty-state">มีข้อมูลครบทุกโรงงานในขอบเขตนี้</td></tr>`;
+    }
+
+    function renderLatest(rows) {
+      const latest = [...rows].sort((a, b) => `${b.date} ${b.time}`.localeCompare(`${a.date} ${a.time}`)).slice(0, 80);
+      el("latestBadge").textContent = `${fmt.format(latest.length)} รายการล่าสุด`;
+      el("latestBody").innerHTML = latest.length ? latest.map((row) => {
+        const distance = Number(row.distance_km);
+        const badge = Number.isFinite(distance) && distance > FAR_DISTANCE_KM ? "badge badge-red" : "badge badge-green";
+        return `<tr>
+          <td>${escapeHtml(row.date)}</td>
+          <td>${escapeHtml(row.time)}</td>
+          <td>${escapeHtml(row.time_slot)}</td>
+          <td>${escapeHtml(row.region)}</td>
+          <td>${escapeHtml(row.department)}</td>
+          <td><strong>${escapeHtml(row.plant)}</strong></td>
+          <td>${escapeHtml(row.recorder)}</td>
+          <td><span class="badge">${escapeHtml(row.has_photo)}</span></td>
+          <td><span class="${badge}">${escapeHtml(row.distance_km || "-")} กม.</span></td>
+        </tr>`;
+      }).join("") : `<tr><td colspan="9" class="empty-state">ไม่มีข้อมูลในช่วงที่เลือก</td></tr>`;
+    }
+
+    function describeDateRange() {
+      const start = el("startDate").value;
+      const end = el("endDate").value;
+      if (!start && !end) return "ทั้งหมด";
+      if (start && end) return `${start} ถึง ${end}`;
+      return start ? `ตั้งแต่ ${start}` : `ถึง ${end}`;
+    }
+
+    function setDateRange(type) {
+      const today = new Date(`${TODAY}T00:00:00`);
+      const dateString = (date) => date.toISOString().slice(0, 10);
+      let start = "";
+      let end = "";
+      if (type === "today") start = end = dateString(today);
+      if (type === "yesterday") {
+        const date = new Date(today);
+        date.setDate(date.getDate() - 1);
+        start = end = dateString(date);
+      }
+      if (type === "week") {
+        const startDate = new Date(today);
+        const day = startDate.getDay() || 7;
+        startDate.setDate(startDate.getDate() - day + 1);
+        start = dateString(startDate);
+        end = dateString(today);
+      }
+      if (type === "month") {
+        start = `${TODAY.slice(0, 7)}-01`;
+        end = dateString(today);
+      }
+      if (type === "quarter") {
+        const month = today.getMonth();
+        const quarterStart = Math.floor(month / 3) * 3;
+        start = dateString(new Date(today.getFullYear(), quarterStart, 1));
+        end = dateString(today);
+      }
+      el("startDate").value = start;
+      el("endDate").value = end;
+      applyFilters();
+    }
+
+    async function handleFile(file) {
+      if (!file) return;
+      const extension = file.name.split(".").pop().toLowerCase();
+      let imported = [];
+      if (extension === "csv") {
+        imported = parseCsv(await file.text()).map(normalizeRecord);
+      } else if (["xlsx", "xls"].includes(extension)) {
+        await ensureXlsxLibrary();
+        const workbook = XLSX.read(await file.arrayBuffer(), { type: "array" });
+        const firstSheet = workbook.Sheets[workbook.SheetNames[0]];
+        imported = XLSX.utils.sheet_to_json(firstSheet, { defval: "" }).map(normalizeRecord);
+      } else {
+        throw new Error("รองรับเฉพาะ CSV, XLSX หรือ XLS");
+      }
+      const before = state.localRecords.length;
+      saveLocalData(mergeRecords(state.localRecords, imported));
+      rebuildRecords();
+      populateFilters();
+      applyFilters();
+      const added = Math.max(0, state.localRecords.length - before);
+      el("importStatus").textContent = `นำเข้า ${fmt.format(imported.length)} รายการ เพิ่มใหม่ ${fmt.format(added)} รายการ และตัดข้อมูลซ้ำแล้ว`;
+    }
+
+    async function ensureXlsxLibrary() {
+      if (window.XLSX) return;
+      const sources = [
+        "https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js",
+        "https://unpkg.com/xlsx@0.18.5/dist/xlsx.full.min.js"
+      ];
+      for (const src of sources) {
+        try {
+          await new Promise((resolve, reject) => {
+            const script = document.createElement("script");
+            script.src = src;
+            script.onload = resolve;
+            script.onerror = reject;
+            document.head.appendChild(script);
+          });
+          if (window.XLSX) return;
+        } catch {}
+      }
+      throw new Error("ยังโหลดตัวอ่าน Excel ไม่สำเร็จ กรุณาใช้ไฟล์ CSV หรือวาง xlsx.full.min.js ใน assets/vendor");
+    }
+
+    function exportCsv() {
+      const csv = "\uFEFF" + toCsv(state.records);
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `cpac-dust-control-combined-${TODAY}.csv`;
+      link.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function rebuildRecords() {
+      state.records = mergeRecords(state.centralRecords, state.localRecords);
+    }
+
+    function escapeHtml(value) {
+      return cleanText(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function bindEvents() {
+      ["startDate", "endDate", "regionFilter", "departmentFilter", "plantFilter", "slotFilter", "distanceFilter", "searchBox"].forEach((id) => {
+        el(id).addEventListener("input", () => {
+          if (id === "regionFilter" || id === "departmentFilter") populateFilters();
+          applyFilters();
+        });
+      });
+      document.querySelectorAll("[data-range]").forEach((button) => {
+        button.addEventListener("click", () => setDateRange(button.dataset.range));
+      });
+      el("resetFiltersBtn").addEventListener("click", () => {
+        ["startDate", "endDate", "regionFilter", "departmentFilter", "plantFilter", "slotFilter", "distanceFilter", "searchBox"].forEach((id) => {
+          el(id).value = id === "distanceFilter" ? "all" : "";
+        });
+        populateFilters();
+        applyFilters();
+      });
+      el("refreshBtn").addEventListener("click", async () => {
+        await loadCentralData();
+        loadLocalData();
+        rebuildRecords();
+        populateFilters();
+        applyFilters();
+      });
+      el("fileInput").addEventListener("change", async (event) => {
+        try {
+          await handleFile(event.target.files[0]);
+        } catch (error) {
+          el("importStatus").textContent = error.message || "นำเข้าไฟล์ไม่สำเร็จ";
+        } finally {
+          event.target.value = "";
+        }
+      });
+      el("exportBtn").addEventListener("click", exportCsv);
+      el("clearLocalBtn").addEventListener("click", () => {
+        if (!confirm("ลบข้อมูลที่นำเข้าไว้ใน browser นี้ใช่ไหม")) return;
+        localStorage.removeItem(LOCAL_KEY);
+        loadLocalData();
+        rebuildRecords();
+        populateFilters();
+        applyFilters();
+        el("importStatus").textContent = "ลบข้อมูล local แล้ว ข้อมูลกลางยังอยู่ครบ";
+      });
+    }
+
+    async function init() {
+      bindEvents();
+      await loadCentralData();
+      loadLocalData();
+      rebuildRecords();
+      populateFilters();
+      setDateRange("all");
+      el("dataStatus").textContent += ` · ${fmt.format(state.records.length)} รายการ`;
+    }
+
+    init();
+  </script>
+</body>
+</html>

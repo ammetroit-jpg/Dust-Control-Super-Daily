@@ -1,0 +1,470 @@
+[
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "ตลิ่งชัน",
+    "plant_code": "ตลิ่งชัน"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "ตลิ่งชัน 3",
+    "plant_code": "ตลิ่งชัน 3"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "บางซ่อน",
+    "plant_code": "บางซ่อน"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "บางซ่อน 3",
+    "plant_code": "บางซ่อน 3"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "บางซ่อน 4",
+    "plant_code": "บางซ่อน 4"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "บางซ่อน 5",
+    "plant_code": "บางซ่อน 5"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "บางศรีเมือง",
+    "plant_code": "บางศรีเมือง"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "พระราม 5",
+    "plant_code": "พระราม 5"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "มหาสวัสดิ์ 2",
+    "plant_code": "มหาสวัสดิ์ 2"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "รัชวิภา",
+    "plant_code": "รัชวิภา"
+  },
+  {
+    "region": "Metro 1",
+    "department": "บางซื่อ",
+    "plant": "รัชวิภา 2",
+    "plant_code": "รัชวิภา 2"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "คาราบาว",
+    "plant_code": "คาราบาว"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "บางโคล่",
+    "plant_code": "บางโคล่"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "บ่อนไก่",
+    "plant_code": "บ่อนไก่"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "บ่อนไก่ 3",
+    "plant_code": "บ่อนไก่ 3"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "พระราม 4/2",
+    "plant_code": "พระราม 4/2"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "พระราม 4/3",
+    "plant_code": "พระราม 4/3"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "พระราม 4/4",
+    "plant_code": "พระราม 4/4"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 4",
+    "plant": "พระราม 4/5",
+    "plant_code": "พระราม 4/5"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 9",
+    "plant": "คลองตัน 2",
+    "plant_code": "คลองตัน 2"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 9",
+    "plant": "คลองตัน 3",
+    "plant_code": "คลองตัน 3"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 9",
+    "plant": "ทับช้าง",
+    "plant_code": "ทับช้าง"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 9",
+    "plant": "บางจาก",
+    "plant_code": "บางจาก"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 9",
+    "plant": "บางจาก 2",
+    "plant_code": "บางจาก 2"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 9",
+    "plant": "พระราม 9/2",
+    "plant_code": "พระราม 9/2"
+  },
+  {
+    "region": "Metro 1",
+    "department": "พระราม 9",
+    "plant": "พระราม 9/5",
+    "plant_code": "พระราม 9/5"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "ชัยพฤกษ์",
+    "plant_code": "ชัยพฤกษ์"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "บางบัวทอง",
+    "plant_code": "บางบัวทอง"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "บางหลวง",
+    "plant_code": "บางหลวง"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "ปากเกร็ด",
+    "plant_code": "ปากเกร็ด"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "รัตนาธิเบศร์",
+    "plant_code": "รัตนาธิเบศร์"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "ลาดหลุมแก้ว",
+    "plant_code": "ลาดหลุมแก้ว"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "สามโคก",
+    "plant_code": "สามโคก"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "แคราย 2",
+    "plant_code": "แคราย 2"
+  },
+  {
+    "region": "Metro 2",
+    "department": "บางบัวทอง",
+    "plant": "ไทรน้อย",
+    "plant_code": "ไทรน้อย"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "คลอง 1",
+    "plant_code": "คลอง 1"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "คลอง 7",
+    "plant_code": "คลอง 7"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "คลอง 9",
+    "plant_code": "คลอง 9"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "คลองหลวง",
+    "plant_code": "คลองหลวง"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "ดอนเมือง",
+    "plant_code": "ดอนเมือง"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "นวนคร 4",
+    "plant_code": "นวนคร 4"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "ปทุมธานี 2",
+    "plant_code": "ปทุมธานี 2"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "รังสิต",
+    "plant_code": "รังสิต"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รังสิต",
+    "plant": "เชียงรากใหญ่",
+    "plant_code": "เชียงรากใหญ่"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "ฉลองกรุง",
+    "plant_code": "ฉลองกรุง"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "นวมินทร์ 2",
+    "plant_code": "นวมินทร์ 2"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "มีนบุรี",
+    "plant_code": "มีนบุรี"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "รามอินทรา 2",
+    "plant_code": "รามอินทรา 2"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "ลาดปลาเค้า",
+    "plant_code": "ลาดปลาเค้า"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "สายไหม",
+    "plant_code": "สายไหม"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "สายไหม 2",
+    "plant_code": "สายไหม 2"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "หนองจอก",
+    "plant_code": "หนองจอก"
+  },
+  {
+    "region": "Metro 2",
+    "department": "รามอินทรา",
+    "plant": "หลักสี่",
+    "plant_code": "หลักสี่"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "บางนา กม.4",
+    "plant_code": "บางนา กม.4"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "บางนา กม.4/2",
+    "plant_code": "บางนา กม.4/2"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "บางนา กม.8-ราม2",
+    "plant_code": "บางนา กม.8-ราม2"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "บางปู",
+    "plant_code": "บางปู"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "ปากน้ำ",
+    "plant_code": "ปากน้ำ"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "พระประแดง",
+    "plant_code": "พระประแดง"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "แพรกษา",
+    "plant_code": "แพรกษา"
+  },
+  {
+    "region": "Metro 3",
+    "department": "บางนา",
+    "plant": "แพรกษา 2",
+    "plant_code": "แพรกษา 2"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "กัลปพฤกษ์",
+    "plant_code": "กัลปพฤกษ์"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "ท่าพระ",
+    "plant_code": "ท่าพระ"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "บางขุนเทียน 2",
+    "plant_code": "บางขุนเทียน 2"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "บางปลากด 3",
+    "plant_code": "บางปลากด 3"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "บางมด",
+    "plant_code": "บางมด"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "บางแค",
+    "plant_code": "บางแค"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "ราษฎร์บูรณะ 2",
+    "plant_code": "ราษฎร์บูรณะ 2"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "ราษฎร์บูรณะ 4",
+    "plant_code": "ราษฎร์บูรณะ 4"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "สะแกงาม 2",
+    "plant_code": "สะแกงาม 2"
+  },
+  {
+    "region": "Metro 3",
+    "department": "พระราม 2",
+    "plant": "เอกชัย",
+    "plant_code": "เอกชัย"
+  },
+  {
+    "region": "Metro 3",
+    "department": "สุวรรณภูมิ",
+    "plant": "กิ่งแก้ว",
+    "plant_code": "กิ่งแก้ว"
+  },
+  {
+    "region": "Metro 3",
+    "department": "สุวรรณภูมิ",
+    "plant": "บางนา กม.23",
+    "plant_code": "บางนา กม.23"
+  },
+  {
+    "region": "Metro 3",
+    "department": "สุวรรณภูมิ",
+    "plant": "บางบ่อ",
+    "plant_code": "บางบ่อ"
+  },
+  {
+    "region": "Metro 3",
+    "department": "สุวรรณภูมิ",
+    "plant": "บางปลา 3",
+    "plant_code": "บางปลา 3"
+  },
+  {
+    "region": "Metro 3",
+    "department": "สุวรรณภูมิ",
+    "plant": "บางพลี 2",
+    "plant_code": "บางพลี 2"
+  },
+  {
+    "region": "Metro 3",
+    "department": "สุวรรณภูมิ",
+    "plant": "ร่มเกล้า",
+    "plant_code": "ร่มเกล้า"
+  },
+  {
+    "region": "Metro 3",
+    "department": "สุวรรณภูมิ",
+    "plant": "เปรง",
+    "plant_code": "เปรง"
+  }
+]
